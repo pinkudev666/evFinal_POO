@@ -1,0 +1,8 @@
+.env
+/venv/
+auxiliares/__pycache__/
+interfaces_usuario/__pycache__/
+modelos/__pycache__/
+negocio/__pycache__/
+servicios/__pycache__/
+*.pyc
